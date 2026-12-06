@@ -21,7 +21,7 @@
 		balloon_alert(user, "You cannot access this!")
 		return FALSE
 	if(dropship_selected)
-		balloon_alert(user, "Model has already been chosen!")
+		balloon_alert(user, "model has already been chosen!")
 		return FALSE
 	return ..()
 
